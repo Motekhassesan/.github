@@ -1,39 +1,74 @@
-# Motekhassesan | نشر متخصصان
+<h1 align="center">✨ نِشر متخصصان ✨</h1>
 
-Welcome to the distinguished **Motekhassesan** — the premium online publishing house committed to elevating voices, designs, and ideas with unwavering professionalism and elegance.
-
----
-
-## ✨ Our Essence
-
-At Motekhassesan, we don’t simply publish — we **curate**, **refine**, and **illuminate**.  
-We stand at the intersection of art, intellect, and precision, delivering end-to-end publishing solutions with finesse and integrity.
+<p align="center">
+  <strong>جایی که کلمات، به هنر بدل می‌شوند</strong><br>
+  <em>Motekhassesan Publishing | Since 1392</em>
+</p>
 
 ---
 
-## 🎯 What We Offer
+## 🕊️ درباره ما
 
-- Tailored manuscript editing, layout, and cover artistry  
-- Elegant print solutions: hardcover, paperback, premium finishes  
-- Digital publishing & audiobook production  
-- Licensing, ISBN facilitation, legal support  
-- A refined experience from first draft to final edition  
+**نِشر متخصصان** فراتر از یک انتشارات است؛  
+ما پلی هستیم میان **اندیشه و تجلی**، میان **ایده و اثر**.  
 
----
-
-## 🌐 Our Vision & Values
-
-We believe that **every manuscript deserves its finest expression** — not just in content, but in presentation, quality, and impact.  
-Integrity, attention to detail, artistic sensibility, and client partnership guide every decision we make.
+در جهانی که صداها بسیارند، ما می‌کوشیم تا صدای شما **با شکوه و اعتبار** شنیده شود.  
+هر پروژه در نشر متخصصان، با **نگاه هنری، دقت علمی و اصالت برند ایرانی** پیش می‌رود.
 
 ---
 
-## 🏛 Brand Identity
+## 💎 فلسفه برند
 
-Motekhassesan embodies sophistication, excellence, and exclusivity.  
-We are a brand for those who seek **more than publication** — those who demand enduring legacy, prestige, and craft.
+زیبایی، نظم، و اصالت — سه رکن اصلی در فلسفه کاری ما هستند.  
+ما باور داریم هر کتاب، **هویتی منحصر‌به‌فرد** دارد و باید با جزئیاتی فاخر متولد شود.  
+
+> از انتخاب واژه تا نوع کاغذ،  
+> از طراحی جلد تا فرم چاپ —  
+> هر تصمیم، روایتی از کیفیت است.
 
 ---
 
-Thank you for joining us in shaping words into enduring works.  
-Welcome to Motekhassesan — where your voice becomes timeless.  
+## 🖋️ رسالت ما
+
+خلق تجربه‌ای **لوکس و به‌یادماندنی** برای نویسندگان، هنرمندان و صاحبان اندیشه.  
+در مسیر چاپ و انتشار، ما تنها یک ناشر نیستیم —  
+بلکه **همراهی وفادار و متخصص** در مسیر تجلی ایده‌های شما هستیم.
+
+---
+
+## 🌐 خدمات ما
+
+- طراحی و صفحه‌آرایی با استانداردهای جهانی  
+- چاپ حرفه‌ای با متریال ممتاز  
+- انتشار دیجیتال و صوتی  
+- اخذ شابک (ISBN) و مجوزهای رسمی  
+- مشاوره برندینگ ادبی و طراحی جلد اختصاصی  
+
+---
+
+## 🕯️ امضای ما
+
+هر اثر در نشر متخصصان با امضای **دقت، ظرافت و وقار** منتشر می‌شود.  
+ما به کیفیت، نه کمیت، ایمان داریم.  
+به جای سرعت، به **تأثیر و ماندگاری** می‌اندیشیم.  
+
+---
+
+## 💫 چشم‌انداز
+
+ایجاد مرجعی بین‌المللی برای نشر حرفه‌ای فارسی‌زبان  
+که هر اثر در آن، درخشان، ماندگار و جهانی باشد.  
+
+---
+
+<p align="center">
+  <strong>🌸 نِشر متخصصان 🌸</strong><br>
+  <em>جایی که هر کلمه، ارزش آفرین است.</em><br><br>
+  <a href="https://www.motekhassesan.com" target="_blank">www.motekhassesan.com</a>
+</p>
+
+---
+
+<p align="center">
+  © 2025 Motekhassesan Publishing — Crafted with passion, precision, and prestige.
+</p>
